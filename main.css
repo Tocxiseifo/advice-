@@ -1,0 +1,80 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Manrope';
+}
+body{
+    background-color: hsl(218, 23%, 16%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.container{
+    background-color: hsl(217, 19%, 24%);
+    width: 430px;
+    height: 250px;
+    margin-top: 190px;
+    border-radius: 10px;
+    text-align: center;
+    flex-direction: column;
+}
+.container p{
+    margin-top: 35px;
+    color: hsl(150, 100%, 66%);
+    text-transform: uppercase;
+}
+.container .text{
+    color: hsl(193, 38%, 86%);
+    margin-top: 20px;
+    font-size: 25px;
+}
+.container  h2{
+    color: hsl(193, 38%, 86%);
+    margin-top: 20px;
+}
+.container img{
+    margin-top: 35px;
+    width: 340px;
+}
+.container .btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+
+}
+.container .btn button{
+   width: 50px; /* Set equal width and height */
+  height: 50px; /* Set equal width and height */
+  background-color: hsl(150, 100%, 66%); /* Example background color */
+  border-radius: 50%; 
+  border-color: hsl(150, 100%, 66%);
+  border-style: solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.container .btn  img{
+    width: 20px;
+    align-items: center;
+    padding-bottom: 30px;
+}
+.container  button:active{
+    box-shadow: 2px 5px 10px 10px hsl(150, 100%, 66%);
+    /* width: 50px; /* Set equal width and height */
+    /* height: 50px; 
+    border-radius: 50%;  */
+    transform: scale(1.2);
+}
+.none{
+    display: none;
+}
+.active{
+    display: flex;
+    flex-direction: column;
+    color: hsl(193, 38%, 86%);
+    font-size: 25px;
+}
